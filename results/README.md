@@ -13,7 +13,7 @@ Configuration folders are named `p<edge density>_N<observed variables>`, for exa
 | `figures/main/` | The four summary figures of the main text (PDF): F1 vs. number of confounders L, F1 vs. sample size T, effect of the number of variables N, and the CauseMe non-Gaussian/nonlinear results |
 | `figures/appendix_f1_auc/<config>/` | Appendix figures for all 20 configurations: F1-score and AUC vs. L for the lag-1, lag-2 and instantaneous graphs, one panel per T, all four algorithms (120 PNGs) |
 | `figures/all_metrics/<config>/` | The same layout for every metric: F1, AUC, precision, recall, FPR and SHD for each graph, plus the runtime vs. T and vs. L (20 PNGs per configuration) |
-| `figures/latent_histograms/<config>/` | Histograms of the latent confounder distributions for each T and L |
+| `figures/histograms/<config>/` | Histograms of the latent confounders, the observed series and the VAR residuals for each T and L |
 | `tables/synthetic_benchmark/<config>/tables.md` | Full numerical results per configuration: F1, AUC, precision, recall, FPR, SHD and runtime for all four algorithms, with the best value per column in bold |
 | `tables/synthetic_benchmark/<config>/summary.csv` | Means (and standard deviations for F1 and AUC) over the 20 runs per algorithm, graph, T and L; the tables above are generated from these files |
 | `tables/synthetic_benchmark/<config>/results_per_run.csv` | Raw metrics for every single run |
