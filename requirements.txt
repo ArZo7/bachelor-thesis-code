@@ -1,0 +1,16 @@
+# Versions used for the thesis experiments (Section 4.4), Python 3.11
+numpy==2.2.6
+pandas==3.1.1
+scikit-learn==1.9.1
+lingam==1.13.0
+torch==2.15.0
+
+# Further dependencies (plots, progress bars, statistics)
+scipy
+matplotlib
+seaborn
+networkx
+tqdm
+
+# Optional: only for code/verify_against_reference.py
+# tidybench  (https://github.com/sweichwald/tidybench, install from source)

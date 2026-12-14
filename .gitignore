@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Outputs written by the scripts (the reported results are in results/)
+code/causal_benchmark_results_*/
+code/causeme_results*/
+code/causeme_scores/
+code/figures_f1_auc/
+code/main_figures/
+code/thesis plots for latex/
+
+# CauseMe data (download from causeme.uv.es)
+code/linear-VAR*/
+code/nongauss-VAR*/
+code/nonlinear-VAR*/
+*.zip
+*.bz2
