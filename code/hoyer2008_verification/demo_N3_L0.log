@@ -1,0 +1,24 @@
+N=3 T=2000 L=0 seed=42
+  true Lag-1         edges: 0
+  true Lag-2         edges: 0
+  true Instantaneous edges: 2
+Hoyer et al. (2008), exact: 249.4 s  [models=1, hidden chosen=0, P(zeros)=0.971]
+    Lag-1         SHD=  0  P=0.00  R=0.00  F1=0.00
+    Lag-2         SHD=  0  P=0.00  R=0.00  F1=0.00
+    Instantaneous SHD=  0  P=1.00  R=1.00  F1=1.00
+    B_0 (Hoyer):
+ [[ 0.   -0.53  0.  ]
+ [ 0.    0.    0.72]
+ [ 0.    0.    0.  ]]
+Latent VAR-LiNGAM (PyTorch): 13.6 s
+    Lag-1         SHD=  0  P=0.00  R=0.00  F1=0.00
+    Lag-2         SHD=  0  P=0.00  R=0.00  F1=0.00
+    Instantaneous SHD=  0  P=1.00  R=1.00  F1=1.00
+VAR-LiNGAM: 0.1 s
+    Lag-1         SHD=  0  P=0.00  R=0.00  F1=0.00
+    Lag-2         SHD=  0  P=0.00  R=0.00  F1=0.00
+    Instantaneous SHD=  0  P=1.00  R=1.00  F1=1.00
+    true B_0 support:
+ [[0 1 0]
+ [0 0 1]
+ [0 0 0]]

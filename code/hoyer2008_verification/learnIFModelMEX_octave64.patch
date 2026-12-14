@@ -1,0 +1,45 @@
+--- /root/lvl/ref/paper-exp/learnIFModelMEX.c	2026-12-02 13:51:41.639388121 +0100
++++ learnIFModelMEX.c	2026-12-02 13:59:26.309726402 +0100
+@@ -789,7 +789,7 @@
+ 				sum = 0;
+ 				for (l = 0;l < indSize;l++)
+ 					sum += IND(p,ind[l],k);
+-				(indres++)->element[(j*indres->numberOfRows)+i] = sum;
++				(indres++)->element[(j*dimensions)+i] = sum;
+ 			} 
+ 			
+ 			free(ind);
+@@ -808,7 +808,7 @@
+ 			sum = 0;
+ 			doubleMatrix *indpm = pm;
+ 			for (k = 0;k < numberOfDataRows;k++)
+-				sum += (indpm++)->element[(i*indpm->numberOfRows)+j];
++				sum += (indpm++)->element[(i*dimensions)+j];
+ 			IND(result,i,j) = sum / numberOfDataRows;
+ 		}
+ }
+@@ -976,11 +976,11 @@
+ 					double *pind = &IND(p,k,0);
+ 					
+ 					for (l = 0;l < numberOfDataRows;l++) {
+-						(indr++)->element[(j*indr->numberOfRows)+i] +=
++						(indr++)->element[(j*dimensions)+i] +=
+ 							(*(pind + l*p.numberOfRows))*(*(ssind + 
+ 							l*ss.numberOfRows));
+ 						
+-						(indr2++)->element[(j*indr2->numberOfRows)+i] +=
++						(indr2++)->element[(j*dimensions)+i] +=
+ 							(*(pind + l*p.numberOfRows))*(*(sind + l*s.numberOfRows));
+ 					}
+ 					
+@@ -997,8 +997,8 @@
+ 			indr = r;
+ 			indr2 = r2;
+ 			for (k = 0;k < numberOfDataRows;k++) {
+-				sum += (indr++)->element[(j*indr->numberOfRows)+i];
+-				sum2 += (indr2++)->element[(j*indr2->numberOfRows)+i];
++				sum += (indr++)->element[(j*dimensions)+i];
++				sum2 += (indr2++)->element[(j*dimensions)+i];
+ 			}
+ 			*(indres++) = sum / numberOfDataRows;
+ 			*(indres2++) = sum2 / numberOfDataRows;
