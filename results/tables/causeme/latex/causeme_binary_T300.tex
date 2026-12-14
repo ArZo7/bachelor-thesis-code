@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{FPR, TPR and F-measure on the CauseMe linear-VAR models at $T = 300$, from the $p$-values thresholded at $0.05$. Mean over the experiments of a model that are scored for all three methods.}
+\label{tab:res-causeme-binary}
+\begin{tabular}{@{}l ccc ccc ccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Latent VAR-LiNGAM} & \multicolumn{3}{c}{VAR-LiNGAM} & \multicolumn{3}{c}{VAR-Lasso} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Model & FPR & TPR & F & FPR & TPR & F & FPR & TPR & F \\
+\midrule
+\texttt{linear-VAR} & 0.046 & 0.821 & 0.698 & 0.047 & 0.824 & 0.696 & 0.062 & 0.901 & 0.672 \\
+\texttt{dense} & 0.053 & 0.736 & 0.600 & 0.057 & 0.742 & 0.595 & 0.080 & 0.908 & 0.583 \\
+\bottomrule
+\end{tabular}
+\end{table}

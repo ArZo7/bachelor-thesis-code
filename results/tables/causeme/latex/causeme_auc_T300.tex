@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{AUC and AUC-PR on the CauseMe linear-VAR models at $T = 300$, as computed by the platform. For models with variants, the value is the mean over the variants. Best value per row in bold. --: not submitted (Section~\ref{sec:causeme-setup}); n/a: no score recorded yet.}
+\label{tab:res-causeme}
+\begin{tabular}{@{}ll ccc ccc@{}}
+\toprule
+ & & \multicolumn{3}{c}{AUC} & \multicolumn{3}{c}{AUC-PR} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Model & $N$ & Latent VAR-LiNGAM & VAR-LiNGAM & VAR-Lasso & Latent VAR-LiNGAM & VAR-LiNGAM & VAR-Lasso \\
+\midrule
+\texttt{linear-VAR} & 5 & 0.975 & \textbf{0.976} & 0.926 & 0.948 & \textbf{0.950} & 0.869 \\
+ & 10 & 0.968 & \textbf{0.969} & 0.924 & 0.879 & \textbf{0.881} & 0.787 \\
+ & 20 & 0.941 & \textbf{0.942} & 0.913 & 0.706 & \textbf{0.707} & 0.674 \\
+ & 40 & \textbf{0.822} & 0.817 & n/a & \textbf{0.217} & 0.206 & n/a \\
+\midrule
+\texttt{dense} & 5 & \textbf{0.977} & \textbf{0.977} & 0.958 & 0.957 & \textbf{0.958} & 0.929 \\
+ & 10 & 0.968 & \textbf{0.969} & 0.945 & 0.893 & \textbf{0.894} & 0.846 \\
+ & 20 & 0.944 & \textbf{0.945} & 0.941 & 0.739 & 0.742 & \textbf{0.760} \\
+ & 40 & 0.811 & 0.804 & \textbf{0.940} & 0.233 & 0.213 & \textbf{0.665} \\
+\bottomrule
+\end{tabular}
+\end{table}
